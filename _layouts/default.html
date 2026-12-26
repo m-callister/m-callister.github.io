@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: site.title }}</title>
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+</head>
+<body>
+  <main>
+    <header>
+      <a class="site-title" href="{{ '/' | relative_url }}">
+        field notes
+      </a>
+    </header>
+
+    {{ content }}
+
+    <footer>
+      <a href="mailto:YOUR-EMAIL-HERE">send me a note →</a>
+    </footer>
+  </main>
+</body>
+</html>
