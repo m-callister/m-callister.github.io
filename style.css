@@ -1,0 +1,75 @@
+body {
+  background: #fff;
+  color: #222;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+main {
+  max-width: 620px;
+  margin: 75px auto;
+  padding: 0 24px;
+}
+
+.site-title {
+  font-size: 23px;
+  font-weight: normal;
+  text-decoration: none;
+  color: #222;
+}
+
+.intro {
+  margin-top: 38px;
+  margin-bottom: 30px;
+}
+
+.posts p {
+  margin: 0 0 13px;
+}
+
+a {
+  color: #222;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: #888;
+}
+
+.date {
+  color: #888;
+  font-size: 13px;
+  margin-left: 5px;
+}
+
+footer {
+  margin-top: 55px;
+  font-size: 13px;
+}
+
+footer a {
+  text-decoration: none;
+}
+
+article h2 {
+  font-size: 22px;
+  font-weight: normal;
+  margin-top: 8px;
+}
+
+.post-content {
+  margin-top: 30px;
+}
+
+.post-content p {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+  main {
+    margin-top: 40px;
+  }
+}
