@@ -24,7 +24,7 @@ felt less inclined to post on it. On the other hand, in a way, I miss the connec
 I am the far-flung friend. Man is man's delight, and speaking of...
 
 I watched You, the Living (2007 dir. Roy Andersson) earlier this morning and emerged nonplussed. I would describe the vignettes as dreamlike and coupled with an unrelenting 
-light.Compositionally, it was quite unconventional, and the cast was enigmatic (I found out later that most of the actors were nonprofessional). This was the first of 
+light. Compositionally, it was quite unconventional, and the cast was enigmatic (I found out later that most of the actors were nonprofessional). This was the first of 
 Andersson's films that I've seen - surely not the last. Altogether, it was profoundly humanistic. It made sense, then, for me to write today - but it's now time to conclude here
 and return out and into the 
 rain. Praise the rain, for it brings more rain;
