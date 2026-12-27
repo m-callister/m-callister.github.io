@@ -30,7 +30,7 @@ Andersson's films that I've seen - surely not the last. Altogether, it was deepl
 supposed to feel as intimate and earnest as it does, but it's now time to 
 return out and into the 
 rain. Praise the rain, for it brings more rain;
-Praise the rain, for it brings more rain (Harjo, Conflict Resolution for Holy Beings). Here I am, time to get back to work reinhabiting once-familiar things.
+Praise the rain, for it brings more rain (Harjo, Conflict Resolution for Holy Beings). Here I am, time to get back to work reinhabiting familiar things.
 
 Therefore, rejoice, O heavens and you who dwell in them! (Revelation 12:12) 
 Therefore rejoice, you, the living, in your lovely warm bed, until Lethe's cold wave wets your fleeing foot! (Goethe, Roman Elegies) 
