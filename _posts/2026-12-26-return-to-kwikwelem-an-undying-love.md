@@ -18,9 +18,9 @@ And, back to lucidity. The ground is slaked, the sky is pale and washed out. It'
 in common with Jon Fosse. I can write a run-on sentence as well as anyone, but I wouldn't exactly call it art. Since returning home from Tromsø a few days ago, I've 
 had little time to breathe but have been finding my footing once again, picking up projects that had been left unfinished and unregarded for months, worming my way back 
 to connection with the world. Things still feel slightly out of place, but nothing feels so much like home to me as touching the damp bark of a western redcedar. This (this being a 
-sort of published diary/blog/reviewing platform/undecided mess) is one such project, though the medium (Github) is new to me. Github as a host for this kind of thing gives me the opportunity to fail upwards and finally learn some code.
+sort of published diary/blog/reviewing platform/undecided mess) is one such project, though the medium (Github) is new to me. I have some hope that Github as a host for this kind of thing might motivate me finally learn to code better. Then again...
 I may have returned to Instagram, but I've never 
-felt less inclined to post on it. On the other hand, I'm not above admitting that, in a way, I miss the connection it enabled with friends far-flung. Especially true now that 
+felt less inclined to post on it. On the other hand, in a way, I miss the connection it enabled with friends far-flung. Especially true now that 
 I am the far-flung friend. Man is man's delight, and speaking of...
 
 I watched You, the Living (2007 dir. Roy Andersson) earlier this morning and emerged nonplussed. I would describe the vignettes as dreamlike and coupled with an unrelenting 
