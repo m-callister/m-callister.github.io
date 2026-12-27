@@ -14,9 +14,9 @@ having recently listened to An Undying Love in a Burning World (2026, Neurosis),
 I'm not prone to or enamoured by moralism so the choice seemed somewhat fitting especially given the time of year, at least now that Christmas has come and gone, 
 though I don't spend most of my listening hours sitting with sludge rock, and it is sludgy, I enjoyed it all the same - we've forgotten that we are wild, so we suffer.
 
-And, back to lucidity. Had to give in to my impulses and write something so very overwrought, but I'm back. The ground is slaked, the sky is pale and washed out. It's been raining and it's going to rain in Vancouver. Really, my writing has little 
+And, back to lucidity. Had to give in to my impulses and write something so very overwrought, but I'm sensible again if not also hallucinatory. The ground is slaked, the sky is pale and washed out. It's been raining and it's going to rain in Vancouver. Really, my writing has little 
 in common with Jon Fosse. I can write a run-on sentence as well as anyone, but I wouldn't exactly call it art. Since returning home from Tromsø a few days ago, I've 
-have been finding my footing once again, picking up projects that had been left unregarded for months, worming my way back 
+have been mostly eating a lot of cakes, picking up various projects that had been left unregarded for months, and worming my way back 
 to connection with my old estranged world. All that without taking myself seriously whatsoever, too. Things still feel slightly out of place, but nothing feels so much like home to me as touching the damp bark of a western redcedar. This (this being a 
 sort of published diary/blog/reviewing platform/undecided mess) is one such project, though the current medium is new to me. I have some hope that Github as a host for this kind of thing might motivate me to finally learn to code better, though I have a distinguished history of avoidance in that realm. A repository without form, and void.
 And I may have returned to Instagram in one sense, but I've never 
@@ -25,8 +25,8 @@ I am the far-flung friend. Man is man's delight, they say (strangely) and speaki
 
 I watched You, the Living (2007 dir. Roy Andersson) earlier this morning and emerged nonplussed. I would describe the vignettes as dreamlike and set against an unrelenting 
 light. Andersson said that his intention was for the light to be merciless, which I like. Impossible to turn away from.
-Compositionally, it was quite unconventional, and the cast was enigmatic (I found out only after that most of the actors were nonprofessional). This was the first of 
-Andersson's films that I've seen - surely not the last. Altogether, it was deeply humanistic. It made sense then for me to write today, and I don't know if this is 
+Compositionally, it was quite unconventional, and the cast was enigmatic (I found out only after that most of the actors were nonprofessional) but the scene order seemed random at times. This was the first of 
+Andersson's films that I've seen - surely not the last! Altogether, humanistic. It made sense then for me to write today, and I don't know if this is 
 supposed to feel as intimate and earnest as it does, but it's now time to 
 return out and into the 
 rain. Praise the rain, for it brings more rain;
@@ -40,5 +40,5 @@ Postscript, some things I have read/watched/listened to recently:
 - Orbital by Samantha Harvey
 - Grigory Sokolov live: https://youtu.be/9n6ZSuVjiwk?si=pfFEkB7V8281SC3n
 - Duke of Groove (young Tobey Maguire, Uma Thurman, only 30 minutes to boot?!)
-- Peep Show (TV)
+- Peep Show (TV series) - it's great, leaves me feeling slightly grubby each time
 
