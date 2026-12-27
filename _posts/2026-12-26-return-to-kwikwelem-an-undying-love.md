@@ -7,7 +7,7 @@ date: 2026-12-26
 This is a prayer, ad nauseum, this is aiming to patch and split the knots ahead, this is a prehistoric drum 
 beating without enterprise, this is mist, the backwards, upwards sky, this is a stone rippling concentric upon breaking the water's surface, this is reading Fosse's Septology hence my punctuation, 
 I have always been so easily influenced by the art I gravitate towards, and this is that we are all reflecting light, and this is scraping away at the barnacled hull 
-of a ship with a rusty chisel, this is writing as meditation, at long last, this is my self warbling in recursions, this 
+of a ship with a rusty chisel, this is anything but a pilsner, this is writing as meditation, at long last, this is my self warbling in recursions, this 
 is December 26 2026, this is a seance, here I am, here I am, here I am, again,
 
 having recently listened to An Undying Love in a Burning World (2026, Neurosis), released on the band's own label, which I decided to listen to based on the title alone, 
