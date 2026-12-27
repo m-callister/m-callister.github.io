@@ -35,3 +35,10 @@ Praise the rain, for it brings more rain (Harjo, Conflict Resolution for Holy Be
 Therefore, rejoice, O heavens and you who dwell in them! (Revelation 12:12) 
 Therefore rejoice, you, the living, in your lovely warm bed, until Lethe's cold wave wets your fleeing foot! (Goethe, Roman Elegies) 
 
+
+Postscript, some things I have read/watched/listened to recently: 
+- Orbital by Samantha Harvey
+- Grigory Sokolov live: https://youtu.be/9n6ZSuVjiwk?si=pfFEkB7V8281SC3n
+- Duke of Groove (young Tobey Maguire, Uma Thurman, only 30 minutes to boot?!)
+- Inferno by Boards of Canada
+
