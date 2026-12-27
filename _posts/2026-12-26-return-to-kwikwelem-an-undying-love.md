@@ -14,9 +14,9 @@ having recently listened to An Undying Love in a Burning World (2026, Neurosis),
 I'm not prone to or enamoured by moralism so the choice seemed somewhat fitting especially given the time of year, at least now that Christmas has come and gone, 
 though I don't spend most of my listening hours sitting with sludge rock, and it is sludgy, I enjoyed it all the same - we've forgotten that we are wild, so we suffer.
 
-And, back to lucidity. Had to give in to my impulses and write something so very overwrought, but I'm sensible again albeit also hallucinatory (as a baseline). The ground is slaked, the sky is pale and washed out. It's been raining and it's going to rain in Vancouver. Really, my writing has little 
+And, back to lucidity. Had to give in to my impulses and write something so very overwrought, but I'm sensible again albeit also hallucinatory (as a baseline). I haven't journalled in quite some time, so writing this feels a bit like being drawn and quartered. The ground is slaked, the sky is pale and washed out. It's been raining and it's going to rain in Vancouver. Really, my writing has little 
 in common with Jon Fosse. I can write a run-on sentence as well as anyone, but I wouldn't exactly call it art. Since returning home from Tromsø a few days ago, I've 
-have been mostly eating a lot of cakes, picking up various projects that had been left unregarded for months, and worming my way back 
+have been mostly eating moreish cakes, picking up various projects that had been left unregarded for months, and worming my way back 
 to connection with my old estranged world. All that without taking myself seriously whatsoever, too. Things still feel slightly out of place, but nothing feels so much like home to me as touching the damp bark of a western redcedar. This (this being a 
 sort of published diary/blog/reviewing platform/undecided mess) is one such project, though the current medium is new to me. I have some hope that Github as a host for this kind of thing might motivate me to finally learn to code better, though I have a distinguished history of avoidance in that realm. A repository without form, and void.
 And I may have returned to Instagram in one sense, but I've never 
