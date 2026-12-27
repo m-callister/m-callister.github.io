@@ -12,13 +12,14 @@ is December 26 2026, this is a seance, here I am, here I am, here I am, again,
 
 having recently listening to An Undying Love in a Burning World (2026, Neurosis), released on the band's old label, which I decided to listen to based on the title alone, 
 I'm not prone to or enamoured by moralism so the choice seemed somewhat fitting especially given the time of year, at least now that Christmas has come and gone, 
-though I don't spend most of my listening hours sitting with sludge rock, I enjoyed it all the same - we've forgotten that we are wild, so we suffer.
+though I don't spend most of my listening hours sitting with sludge rock, and it is sludgy, I enjoyed it all the same - we've forgotten that we are wild, so we suffer.
 
 And, back to lucidity. The ground is slaked, the sky is pale and washed out. It's been raining and it's going to rain in Vancouver. Really, my writing has little 
 in common with Jon Fosse. I can write a run-on sentence as well as anyone, but I wouldn't exactly call it art. Since returning home from Tromsø a few days ago, I've 
 had little time to breathe but have been finding my footing once again, picking up projects that had been left unfinished and unregarded for months, worming my way back 
 to connection with the world. Things still feel slightly out of place, but nothing feels so much like home to me as touching the damp bark of a western redcedar. This (this being a 
-sort of published diary/blog/reviewing platform/undecided mess) is one such project, though the medium (Github) is new to me. I may have returned to Instagram, but I've never 
+sort of published diary/blog/reviewing platform/undecided mess) is one such project, though the medium (Github) is new to me. Github as a host for this kind of thing gives me the opportunity to fail upwards and finally learn some code.
+I may have returned to Instagram, but I've never 
 felt less inclined to post on it. On the other hand, I'm not above admitting that, in a way, I miss the connection it enabled with friends far-flung. Especially true now that 
 I am the far-flung friend. Man is man's delight, and speaking of...
 
